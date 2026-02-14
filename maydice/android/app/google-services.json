@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "46675301442",
+    "project_id": "mayapp-d4f83",
+    "storage_bucket": "mayapp-d4f83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46675301442:android:fc5da90ad70faa92d209db",
+        "android_client_info": {
+          "package_name": "com.example.maydice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTmIwuIjlxYLK0qVP1lqLHOagFVzVKUU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46675301442:android:b38edadd157eb63cd209db",
+        "android_client_info": {
+          "package_name": "com.example.registration_form"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTmIwuIjlxYLK0qVP1lqLHOagFVzVKUU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
